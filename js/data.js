@@ -8,7 +8,7 @@ window.LIVROS = [
     autor: "Graciliano Ramos",
     ano: 1938,
     cor: "#c98b4a",
-    capa: "images/capas/vidas-secas.svg",
+    capa: "images/capas/vidas-secas.png",
     autorImagem: "images/autores/graciliano-ramos.svg",
     resumo: [
       "Vidas Secas é o livro que mais me fez pensar na vida no sertão. A história acompanha uma família de retirantes formada por Fabiano, Sinha Vitória, os dois meninos e a cachorra Baleia. Eles fogem da seca e caminham sem rumo pelo interior do Nordeste, procurando um lugar onde possam descansar.",
@@ -29,7 +29,7 @@ window.LIVROS = [
     autor: "Maurice Druon",
     ano: 1957,
     cor: "#5f8f4e",
-    capa: "images/capas/menino-dedo-verde.svg",
+    capa: "images/capas/menino-dedo-verde.png",
     autorImagem: "images/autores/maurice-druon.svg",
     resumo: [
       "Eu conheci O Menino do Dedo Verde como um conto leve, mas ele fala de coisas grandes. Tistu é um menino rico, filho de pais donos de uma grande fábrica de canhões. Nos primeiros dias de aula ele é expulso por dormir em sala, e a família decide que a educação dele vai acontecer dentro de casa.",
@@ -50,7 +50,7 @@ window.LIVROS = [
     autor: "Mia Couto",
     ano: 1992,
     cor: "#3f5a7a",
-    capa: "images/capas/terra-sonambula.svg",
+    capa: "images/capas/terra-sonambula.png",
     autorImagem: "images/autores/mia-couto.svg",
     resumo: [
       "Terra Sonâmbula me levou para Moçambique logo depois da guerra civil. A história começa com dois companheiros de viagem muito diferentes. Tuahir é um velho que carrega memórias pesadas, e Muidinga é um menino que quase não conhece o mundo. Eles caminham por uma estrada poeirenta, cercados de destruição e silêncio.",
@@ -71,7 +71,7 @@ window.LIVROS = [
     autor: "Aldous Huxley",
     ano: 1932,
     cor: "#2f6f6a",
-    capa: "images/capas/admiravel-mundo-novo.svg",
+    capa: "images/capas/admiravel-mundo-novo.png",
     autorImagem: "images/autores/aldous-huxley.svg",
     resumo: [
       "Admirável Mundo Novo se passa em um futuro em que as pessoas nascem em laboratórios e são divididas em castas, desde as mais inteligentes até as que fazem trabalhos simples. Desde pequenas, todas são condicionadas a gostar da vida que têm e a não desejar nada diferente.",
@@ -92,7 +92,7 @@ window.LIVROS = [
     autor: "Aluísio Azevedo",
     ano: 1890,
     cor: "#8b3a1e",
-    capa: "images/capas/o-cortico.svg",
+    capa: "images/capas/o-cortico.png",
     autorImagem: "images/autores/aluisio-azevedo.svg",
     resumo: [
       "O Cortiço se passa no Rio de Janeiro do fim do século XIX, em uma casa de cômodos apertados onde moram muitas famílias pobres. Quem move a história é João Romão, um português ambicioso que aos poucos transforma um pequeno negócio em um cortiço cheio de moradores.",
@@ -113,7 +113,7 @@ window.LIVROS = [
     autor: "Carolina Maria de Jesus",
     ano: 1960,
     cor: "#7a5234",
-    capa: "images/capas/quarto-de-despejo.svg",
+    capa: "images/capas/quarto-de-despejo.png",
     autorImagem: "images/autores/carolina-maria-de-jesus.svg",
     resumo: [
       "Quarto de Despejo é o diário de uma mulher que vive na favela do Canindé, em São Paulo. Carolina escreve sobre o dia a dia com os filhos, a fome, a luta para catar papel e vender material reciclável, e os olhares que a sociedade lança sobre pessoas como ela.",

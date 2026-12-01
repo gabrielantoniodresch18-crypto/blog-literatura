@@ -9,7 +9,7 @@ window.LIVROS = [
     ano: 1938,
     cor: "#c98b4a",
     capa: "images/capas/vidas-secas.png",
-    autorImagem: "images/autores/graciliano-ramos.svg",
+    autorImagem: "images/autores/graciliano-ramos.png",
     resumo: [
       "Vidas Secas é o livro que mais me fez pensar na vida no sertão. A história acompanha uma família de retirantes formada por Fabiano, Sinha Vitória, os dois meninos e a cachorra Baleia. Eles fogem da seca e caminham sem rumo pelo interior do Nordeste, procurando um lugar onde possam descansar.",
       "Depois de muito andar, encontram uma fazenda abandonada e decidem ficar por ali. Fabiano passa a cuidar do gado de um fazendeiro e se esforça para garantir o sustento da família. Mas ele é tratado com humilhação e sente que a vida dele vale pouco para quem tem dinheiro.",
@@ -30,7 +30,7 @@ window.LIVROS = [
     ano: 1957,
     cor: "#5f8f4e",
     capa: "images/capas/menino-dedo-verde.png",
-    autorImagem: "images/autores/maurice-druon.svg",
+    autorImagem: "images/autores/maurice-druon.png",
     resumo: [
       "Eu conheci O Menino do Dedo Verde como um conto leve, mas ele fala de coisas grandes. Tistu é um menino rico, filho de pais donos de uma grande fábrica de canhões. Nos primeiros dias de aula ele é expulso por dormir em sala, e a família decide que a educação dele vai acontecer dentro de casa.",
       "Nas aulas com o jardineiro Bigode, Tistu descobre um dom muito especial. Ele tem o dedo verde, e basta um toque seu para que plantas e flores nasçam onde ele encostar. Esse segredo cria uma cumplicidade bonita entre os dois, quase uma amizade escondida do resto do mundo.",
@@ -51,7 +51,7 @@ window.LIVROS = [
     ano: 1992,
     cor: "#3f5a7a",
     capa: "images/capas/terra-sonambula.png",
-    autorImagem: "images/autores/mia-couto.svg",
+    autorImagem: "images/autores/mia-couto.png",
     resumo: [
       "Terra Sonâmbula me levou para Moçambique logo depois da guerra civil. A história começa com dois companheiros de viagem muito diferentes. Tuahir é um velho que carrega memórias pesadas, e Muidinga é um menino que quase não conhece o mundo. Eles caminham por uma estrada poeirenta, cercados de destruição e silêncio.",
       "Em certo momento, encontram um ônibus queimado, com corpos dentro dele. Ao lado do veículo, há uma mala com os cadernos de Kindzu, outro homem que também foi arrancado da sua terra pela guerra. A partir desses cadernos, o livro abre espaço para as histórias que Kindzu escreveu.",
@@ -72,7 +72,7 @@ window.LIVROS = [
     ano: 1932,
     cor: "#2f6f6a",
     capa: "images/capas/admiravel-mundo-novo.png",
-    autorImagem: "images/autores/aldous-huxley.svg",
+    autorImagem: "images/autores/aldous-huxley.png",
     resumo: [
       "Admirável Mundo Novo se passa em um futuro em que as pessoas nascem em laboratórios e são divididas em castas, desde as mais inteligentes até as que fazem trabalhos simples. Desde pequenas, todas são condicionadas a gostar da vida que têm e a não desejar nada diferente.",
       "Nesse mundo, o prazer é constante e a tristeza é apagada com uma droga chamada soma. As pessoas trocam de parceiros com facilidade, consomem sem parar e evitam qualquer assunto profundo. O personagem que mais me chamou atenção foi Bernard Marx, que não se sente bem com essa vida e começa a questionar tudo.",
@@ -93,7 +93,7 @@ window.LIVROS = [
     ano: 1890,
     cor: "#8b3a1e",
     capa: "images/capas/o-cortico.png",
-    autorImagem: "images/autores/aluisio-azevedo.svg",
+    autorImagem: "images/autores/aluisio-azevedo.png",
     resumo: [
       "O Cortiço se passa no Rio de Janeiro do fim do século XIX, em uma casa de cômodos apertados onde moram muitas famílias pobres. Quem move a história é João Romão, um português ambicioso que aos poucos transforma um pequeno negócio em um cortiço cheio de moradores.",
       "Dentro desse lugar, a vida é intensa e barulhenta. Há Rita Baiana, uma mulher cheia de sensualidade e energia, Jerônimo, um português que se apaixona pelo jeito de viver dos brasileiros, e Bertoleza, uma mulher escravizada que trabalha para João Romão. Cada um deles representa uma parte da sociedade daquela época.",
@@ -114,7 +114,7 @@ window.LIVROS = [
     ano: 1960,
     cor: "#7a5234",
     capa: "images/capas/quarto-de-despejo.png",
-    autorImagem: "images/autores/carolina-maria-de-jesus.svg",
+    autorImagem: "images/autores/carolina-maria-de-jesus.png",
     resumo: [
       "Quarto de Despejo é o diário de uma mulher que vive na favela do Canindé, em São Paulo. Carolina escreve sobre o dia a dia com os filhos, a fome, a luta para catar papel e vender material reciclável, e os olhares que a sociedade lança sobre pessoas como ela.",
       "Ela registra cada detalhe com muita sinceridade. Fala da alegria de encontrar um livro, das brigas com vizinhos, da dificuldade de ter comida na mesa e do sonho de sair daquele lugar. A escrita é direta e muito humana, como se ela estivesse conversando com a gente.",

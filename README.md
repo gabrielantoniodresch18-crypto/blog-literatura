@@ -34,7 +34,7 @@ Para adicionar um livro novo, copie um bloco existente, mude o `id` (sem espaço
 - Capas em `images/capas/`, no formato PNG, com proporção próxima de 2 por 3.
 - Imagens dos autores em `images/autores/`.
 
-As capas são as que foram enviadas pelo dono do blog, e os retratos dos autores ainda são ilustrações originais. Se quiser usar capas reais ou fotos dos autores, substitua os arquivos mantendo o mesmo nome, e confirme que você tem direito de uso dessas imagens.
+As capas são as que foram enviadas pelo dono do blog, e os retratos dos autores também foram enviados pelo dono do blog. Se quiser usar capas reais ou fotos dos autores, substitua os arquivos mantendo o mesmo nome, e confirme que você tem direito de uso dessas imagens.
 
 ## Como ver o site
 

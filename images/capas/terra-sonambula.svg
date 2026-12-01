@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Capa ilustrada de Terra Sonâmbula">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f3e5c"/>
+      <stop offset="1" stop-color="#5c3a21"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#g)"/>
+  <circle cx="215" cy="110" r="42" fill="#f6e7c1"/>
+  <circle cx="232" cy="98" r="36" fill="#2f3e5c" opacity="0.35"/>
+  <circle cx="50" cy="70" r="2" fill="#fbf1e3"/>
+  <circle cx="90" cy="45" r="2.5" fill="#fbf1e3"/>
+  <circle cx="130" cy="95" r="1.8" fill="#fbf1e3"/>
+  <circle cx="160" cy="55" r="2" fill="#fbf1e3"/>
+  <circle cx="40" cy="150" r="1.6" fill="#fbf1e3"/>
+  <path d="M0 260 L300 260 L300 300 L0 300Z" fill="#3b2215" opacity="0.6"/>
+  <path d="M120 300 L150 180 L180 300Z" fill="#8a5a34" opacity="0.8"/>
+  <rect x="104" y="232" width="78" height="34" rx="6" fill="#1d1410"/>
+  <rect x="112" y="240" width="14" height="12" rx="2" fill="#f6d58e" opacity="0.7"/>
+  <rect x="132" y="240" width="14" height="12" rx="2" fill="#f6d58e" opacity="0.7"/>
+  <rect x="152" y="240" width="14" height="12" rx="2" fill="#f6d58e" opacity="0.7"/>
+  <circle cx="116" cy="268" r="6" fill="#1d1410"/>
+  <circle cx="170" cy="268" r="6" fill="#1d1410"/>
+  <rect x="18" y="18" width="264" height="414" rx="12" fill="none" stroke="#fbf1e3" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="150" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="700" fill="#fbf1e3">Terra</text>
+  <text x="150" y="386" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="700" fill="#fbf1e3">Sonâmbula</text>
+  <text x="150" y="418" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="12" letter-spacing="2" fill="#f6d58e">MIA COUTO</text>
+</svg>

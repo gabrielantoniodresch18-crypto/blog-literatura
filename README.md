@@ -1,4 +1,4 @@
-# Páginas Empoeiradas
+# Blog do Dresch
 
 Blog de literatura em formato de site, com cor principal marrom, feito para ser bonito e fluido no celular.
 

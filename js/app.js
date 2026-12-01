@@ -4,7 +4,7 @@
   var app = document.getElementById("app");
   var LIVROS = window.LIVROS || [];
   var SOBRE = window.SOBRE_MIM || {};
-  var NOME_BLOG = "Páginas Empoeiradas";
+  var NOME_BLOG = "Blog do Dresch";
 
   function escapar(texto) {
     return String(texto).replace(/[&<>"']/g, function (c) {

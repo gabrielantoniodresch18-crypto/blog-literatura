@@ -132,28 +132,20 @@ window.LIVROS = [
 
 // Aba "Sobre mim". Substitua os textos entre colchetes pelas suas informações.
 window.SOBRE_MIM = {
-  nome: "[Seu nome]",
-  subtitulo: "[Uma frase que te descreva como leitor]",
+  nome: "Gabriel Dresch",
+  subtitulo: "Um leitor que gosta de livros sobre empreendedorismo, economia e marketing",
   secoes: [
     {
       titulo: "Quem sou eu",
-      texto: "[Conte quem você é, sua idade, sua cidade e o que faz no dia a dia.]"
-    },
-    {
-      titulo: "Minha relação com a leitura",
-      texto: "[Como os livros entraram na sua vida e o que eles representam para você.]"
+      texto: "Sou um leitor que gosta de livros sobre empreendedorismo, economia e marketing."
     },
     {
       titulo: "Meu livro favorito",
-      texto: "[Nome do livro, autor e por que ele marcou você.]"
+      texto: "Meu livro favorito é Como Fazer Amigos e Influenciar Pessoas."
     },
     {
       titulo: "Por que criei este blog",
-      texto: "[Escreva a sua motivação para compartilhar essas leituras.]"
-    },
-    {
-      titulo: "Contato",
-      texto: "[Seu e-mail ou Instagram para quem quiser conversar sobre livros.]"
+      texto: "Criei esse blog para mostrar as minhas leituras do colégio."
     }
   ]
 };

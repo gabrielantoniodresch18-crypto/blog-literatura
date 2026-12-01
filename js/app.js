@@ -140,7 +140,6 @@
     return (
       '<section class="secao sobre">' +
         '<div class="sobre-cabeca revelar">' +
-          '<div class="avatar-moldura"><div class="avatar-vazio">Sua foto aqui</div></div>' +
           '<span class="etiqueta">Sobre mim</span>' +
           "<h1>" + escapar(SOBRE.nome || "") + "</h1>" +
           '<p class="autor-linha">' + escapar(SOBRE.subtitulo || "") + "</p>" +

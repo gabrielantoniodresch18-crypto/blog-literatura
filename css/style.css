@@ -722,6 +722,8 @@ h3 {
 
   .topo {
     padding: 12px 5vw;
+    /* backdrop-filter criaria um novo contexto e prenderia o menu fixo no topo */
+    backdrop-filter: none;
   }
 
   .secao {
